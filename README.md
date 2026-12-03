@@ -23,22 +23,11 @@ To create the solid model from given drawing and section the solid model
 9. Apply **Section Analysis** to view the cut section of the solid.
 10. Save the completed model.
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+<img width="803" height="757" alt="image" src="https://github.com/user-attachments/assets/7000412b-8b50-499f-8c8d-ae834d38b644" />
 
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+<img width="872" height="701" alt="image" src="https://github.com/user-attachments/assets/b6796c64-eba1-41b2-9f35-8e1226e5bbb0" />
 
-
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
-
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
 
 ## INPUT:
 
